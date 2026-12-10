@@ -1,0 +1,19 @@
+SAMPLE OUTPUT (illustrative)
+Open browser: http://127.0.0.1:5000
+
+Example:
+Title: Outdated Apache Server
+Asset: Web Server 01
+Severity: Critical
+Internet exposed: Yes
+Known exploit: Yes
+Status: Open
+Discovered date: today's date
+
+AI assessment:
+Risk score: 100/100
+Risk level: Critical
+Recommendation: Fix immediately; consider isolating the affected asset.
+
+The finding appears in the Vulnerability Register. The dashboard updates its counts.
+Exact score depends on discovered date. The database starts empty.

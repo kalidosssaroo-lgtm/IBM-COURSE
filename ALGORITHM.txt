@@ -1,0 +1,22 @@
+AIM
+To develop a full-stack AI-assisted Vulnerability Management System using Python Flask, HTML, CSS, JavaScript and SQLite.
+
+ALGORITHM
+1. Start the Flask backend.
+2. Create the SQLite database table if it does not exist.
+3. Open the web dashboard in a browser.
+4. Fetch records and statistics from backend API endpoints.
+5. Accept vulnerability details from the frontend form.
+6. Validate required fields, dropdown values and date.
+7. Assign base points according to severity.
+8. Add points for internet exposure, known exploit and finding age.
+9. Cap score at 100 and classify risk as Low, Medium, High or Critical.
+10. Generate a remediation recommendation.
+11. Save or update the record in SQLite.
+12. Refresh dashboard cards, chart and table.
+13. Allow search, status filtering, editing and deletion.
+14. Export records as a CSV report when requested.
+15. Stop the server with Ctrl+C.
+
+RESULT
+A full-stack vulnerability management web application is developed with frontend, backend, database, risk prioritization and CSV reporting.
